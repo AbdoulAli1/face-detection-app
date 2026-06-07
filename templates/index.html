@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Reconnaissance de Visage</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Reconnaissance de Visage</h1>
+    <p class="subtitle">YOLO  CNN - Comparaison de modèles</p>
+
+    <div class="card">
+
+        <input type="file" id="imageInput">
+
+        <select id="modelSelect">
+            <option value="yolo">YOLO (Détection + Classification)</option>
+            <option value="cnn">CNN (Classification)</option>
+        </select>
+
+        <button onclick="sendImage()">Analyser</button>
+
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="webcam-section">
+        <video id="video" width="400" autoplay></video>
+        <br>
+        <button onclick="startCamera()">Activer Webcam</button>
+        <button onclick="captureImage()">Capturer & Analyser</button>
+    </div>
+
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
